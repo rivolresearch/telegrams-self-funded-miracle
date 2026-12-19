@@ -1,0 +1,10 @@
+# Python 3.10+ standard library only.
+#
+# Zero third-party packages and zero private API keys are required to run:
+#   - scripts/verify_offline.py    (offline ledger, conservation, OPSEC & SHA-256 verifier)
+#   - scripts/verify_live.py       (live public TON, SEC EDGAR, GLEIF, SHAB & Wayback verifier)
+#   - scripts/build_sha256sums.py  (SHA256SUMS.txt manifest generator)
+#
+# All HTTP calls in scripts/verify_live.py use Python's built-in urllib.request.
+# Optional environment variables (TONCENTER_API_KEY, GITHUB_TOKEN) may be set
+# only if public rate limits are encountered.
